@@ -27,6 +27,7 @@
 
 ## 三、上库规则（所有 Agent 遵守）
 
+0. **量化为永久私有**：`quant-strategies` 永不公开，源码/.ex5/参数/set 一律不外流；没完善的项目也保持 Private。禁止把任何私有仓库改成 Public。
 1. 先查这份清单，已上库的只做增量更新，**不新建同名仓库**。
 2. 大文件（exe/dll/zip/mp4/bin/csv 大数据/venv/node_modules/dist）**不入库**，只留源码与文档；需要备份的大数据单独走 Release 或网盘。
 3. 单个文件不得超 100MB；超了走 Release 附件（单文件上限 2GB）。
